@@ -682,8 +682,8 @@ export default function MinecraftWorld({ night, paused, onInteract, onToggleNigh
             <span><b>Esc</b> release mouse</span>
           </div>
           <p className="lock-hint">Walk into the house — the bookshelf, crafting table, chest, and painting hold my research, interests, contact info, and bio. Or use the hotbar below.</p>
-          <a className="retro-link" href={withBasePath("/retro/")} onClick={(e) => e.stopPropagation()}>
-            📟 Prefer 1996? Visit the retro version →
+          <a className="retro-link" href={withBasePath("/")} onClick={(e) => e.stopPropagation()}>
+            View the profile site →
           </a>
         </div>
       </div>
