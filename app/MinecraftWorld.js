@@ -306,7 +306,7 @@ export default function MinecraftWorld({
     interactives.push({ mesh: chest, key: "contact", label: "Chest — Contact & Links" });
 
     // painting with headshot on the back interior wall
-    const headshot = new THREE.TextureLoader().load("/images/headshot.jpg");
+    const headshot = new THREE.TextureLoader().load(withBasePath("/images/headshot.jpg"));
     headshot.colorSpace = THREE.SRGBColorSpace;
     const frame = new THREE.Mesh(new THREE.BoxGeometry(1.5, 1.5, 0.08), mat(logSide));
     frame.position.set(0, 1.55, -1.95);
