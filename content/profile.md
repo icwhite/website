@@ -1,6 +1,6 @@
 <!--
   Edit this file to update your website. Both versions read from it:
-    - the 3D Minecraft site at /
+    - the 3D interactive world at /world/
     - the 90s retro site at /retro
 
   Format rules:
@@ -38,6 +38,19 @@ Designing agents that can reason about complex repositories and resolve real sof
 
 
 ## Publications
+
+### Zephyrus-R1: Agentic Reinforcement Learning for Weather Reporting
+venue: arXiv, 2026
+authors: Fengfei Yu, Marshall Fisher, Isadora White, Sumanth Varambally, Yasaman Jafari, Shivam Yadav, Samuel M. Bartlett, Shawn Roj, Benjamin J. Moore, Michael D. Warner, Luyu Han, Zhirui Xia, Duncan Watson-Parris, Taylor Berg-Kirkpatrick, Yian Ma, Rose Yu
+description: Applies agentic reinforcement learning to writing natural-language weather forecast reports, a domain where outputs can't easily be checked against a ground-truth answer.
+link: Paper | https://arxiv.org/abs/2610.25625
+
+### Visual Abstention in Unified Multimodal Models
+venue: arXiv, 2026
+authors: Chufan Shi, Cheng Yang, Tiannuo Yang, Isadora White, Yiwei Chen, Taylor Berg-Kirkpatrick, Xuezhe Ma
+description: Formalizes visual abstention: a unified multimodal model should recognize when a requested visual edit is impossible, say so, and decline to generate it.
+link: Paper | https://arxiv.org/abs/2610.07887
+link: Website | https://visual-abstention.github.io
 
 ### SecureVibe: Making Vibe Coding More Secure
 venue: arXiv, 2026
@@ -104,5 +117,6 @@ link: Code | https://github.com/icwhite/codenames
 
 - Email | mailto:i2white@ucsd.edu
 - CV | /data/12012025CV.pdf
+- Google Scholar | https://scholar.google.com/citations?user=EasQLsAAAAAJ&hl=en
 - X | https://twitter.com/isadorcw
 - GitHub | https://github.com/icwhite/

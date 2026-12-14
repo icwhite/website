@@ -1,6 +1,7 @@
 import { getProfile } from "../lib/content";
 import { withBasePath } from "../lib/basePath";
 import InlineText from "./InlineText";
+import VisitorCounter from "./VisitorCounter";
 
 export const metadata = {
   title: "Isadora White's Home Page",
@@ -292,7 +293,7 @@ export default function RetroPage() {
                 {link.label}
               </a>
             ))}
-            <a href={withBasePath("/minecraft/")}>Minecraft Version</a>
+            <a href={withBasePath("/world/")}>Interactive World</a>
           </div>
 
           <h2 className="retro-h2">My Research Interests</h2>
@@ -327,9 +328,7 @@ export default function RetroPage() {
             </div>
           </div>
 
-          <div className="counter">
-            You are visitor № <b>000042</b>
-          </div>
+          <VisitorCounter />
 
         </div>
       </div>
